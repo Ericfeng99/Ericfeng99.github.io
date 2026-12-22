@@ -66,6 +66,24 @@
 .classic-main{min-width:0}
 .classic-bio{grid-template-columns:145px minmax(0,1fr);column-gap:29px;row-gap:0;align-items:start}
 .classic-photo{grid-column:1;grid-row:1 / span 2;margin:0}
+.portrait-email {
+  display:block;
+  margin:10px -16px 0;
+  text-align:center;
+  font:13px/1.5 Georgia,"Times New Roman",serif;
+  overflow-wrap:anywhere;
+}
+.portrait-linkedin {
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  margin:2px auto 0;
+}
+.portrait-email:hover,.portrait-linkedin:hover { color:var(--ink); }
+@media(max-width:850px) {
+  .portrait-email { margin-inline:0; font-size:14px; }
+}
 .classic-bio>.role{grid-column:2;grid-row:1;border-left:3px solid #6880a3;padding:2px 0 3px 15px;margin:2px 0 19px}
 .role-title{display:block;font-family:var(--ui);font-weight:700;font-size:15.5px;line-height:1.4;color:#314f74}
 .role-school{display:block;font-family:var(--ui);font-size:13.5px;line-height:1.45;color:#6c7787;margin-top:4px}
@@ -345,9 +363,16 @@ html[data-theme="dark"] .media-disclosure .photo-stack img{background:#242e39;bo
 <h1>Siyuan Feng<span class="other-name">冯思远 · Eric Feng</span></h1>
 <div class="classic-bio">
 <div class="classic-photo"><img alt="Portrait of Siyuan Feng" class="portrait" fetchpriority="high" height="684" src="profile.jpg" width="500"/>
+<a class="portrait-email" href="mailto:eric_feng2006@outlook.com">eric_feng2006<wbr>@outlook.com</a>
+<a class="portrait-linkedin" href="https://www.linkedin.com/in/siyuan-feng-aa290044a/" target="_blank" rel="me noopener noreferrer" aria-label="Siyuan Feng on LinkedIn (opens in a new tab)" title="LinkedIn">
+  <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+    <circle cx="3" cy="3" r="2.7"/>
+    <path d="M.65 7.7h4.7v15.6H.65zM8.4 7.7h4.5v2.13h.06c.63-1.21 2.16-2.53 4.47-2.53 4.78 0 5.87 3.14 5.87 7.23v8.77h-4.76v-7.77c0-1.81-.04-4.14-2.53-4.14-2.55 0-2.94 1.98-2.94 4.01v7.9H8.4z"/>
+  </svg>
+</a>
 </div>
 <div class="role"><span class="role-title">Mathematics undergraduate</span><span class="role-school">University of Warwick</span></div>
-<div class="intro-copy"><p>I am a Mathematics undergraduate at the University of Warwick, with a research focus on the mathematical theory of machine learning. My interests include neural-network theory, optimisation dynamics, infinite-width limits, hyperparameter transfer, and scaling laws.</p><p>I am currently a member of <a href="https://www.lfhsgre.org/" rel="noopener noreferrer" target="_blank">Professor Fanghui Liu</a>'s research group, where I collaborate with <a href="https://kuaaannn.github.io/" rel="noopener noreferrer" target="_blank">Yikuan Li</a> on learning-rate schedules and training dynamics. I am particularly interested in the interaction between data schedules and learning-rate schedules. I am also beginning to explore the mathematical relationship between checkpoint averaging and learning-rate decay under the guidance of <a href="https://warwick.ac.uk/fac/sci/dcs/people/Ranko_Lazic/" rel="noopener noreferrer" target="_blank">Professor Ranko Lazić</a>.</p><p>In addition to my research, I was appointed as a Graduate Teaching Assistant (GTA) at Warwick's Mathematics Institute during my undergraduate studies, where I lead small-group mathematics supervisions.</p><div class="quick-links"><a class="" href="mailto:eric_feng2006@outlook.com">Email</a><a class="" href="cv-en.pdf" rel="noopener noreferrer" target="_blank">CV (English)</a><a class="language-link" href="index.html">中文</a></div></div></div>
+<div class="intro-copy"><p>I am a Mathematics undergraduate at the University of Warwick, with a research focus on the mathematical theory of machine learning. My interests include neural-network theory, optimisation dynamics, infinite-width limits, hyperparameter transfer, and scaling laws.</p><p>I am currently a member of <a href="https://www.lfhsgre.org/" rel="noopener noreferrer" target="_blank">Professor Fanghui Liu</a>'s research group, where I collaborate with <a href="https://kuaaannn.github.io/" rel="noopener noreferrer" target="_blank">Yikuan Li</a> on learning-rate schedules and training dynamics. I am particularly interested in the interaction between data schedules and learning-rate schedules. I am also beginning to explore the mathematical relationship between checkpoint averaging and learning-rate decay under the guidance of <a href="https://warwick.ac.uk/fac/sci/dcs/people/Ranko_Lazic/" rel="noopener noreferrer" target="_blank">Professor Ranko Lazić</a>.</p><p>In addition to my research, I was appointed as a Graduate Teaching Assistant (GTA) at Warwick's Mathematics Institute during my undergraduate studies, where I lead small-group mathematics supervisions.</p><div class="quick-links"><a class="" href="cv-en.pdf" rel="noopener noreferrer" target="_blank">CV (English)</a><a class="language-link" href="index.html">中文</a></div></div></div>
 <p class="research-methods">I am interested in the nonlinear dynamics and scaling limits of neural-network training. Using spectral analysis, perturbation theory, and asymptotic methods, I study the stability of optimisation trajectories and how network width, training steps, and learning-rate strategies shape the training process. My interests also include stochastic processes, Brownian motion, and related stochastic differential equations, particularly the effects of stochastic perturbations on training dynamics and optimisation.</p><div class="profile-facts">
 <div class="quick-row">
 <strong>Education</strong>
