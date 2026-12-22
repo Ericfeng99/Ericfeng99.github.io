@@ -66,13 +66,6 @@
 .classic-main{min-width:0}
 .classic-bio{grid-template-columns:145px minmax(0,1fr);column-gap:29px;row-gap:0;align-items:start}
 .classic-photo{grid-column:1;grid-row:1 / span 2;margin:0}
-.portrait-email {
-  display:block;
-  margin:10px -16px 0;
-  text-align:center;
-  font:13px/1.5 Georgia,"Times New Roman",serif;
-  overflow-wrap:anywhere;
-}
 .portrait-linkedin {
   display:grid;
   place-items:center;
@@ -80,10 +73,7 @@
   height:44px;
   margin:2px auto 0;
 }
-.portrait-email:hover,.portrait-linkedin:hover { color:var(--ink); }
-@media(max-width:850px) {
-  .portrait-email { margin-inline:0; font-size:14px; }
-}
+.portrait-linkedin:hover { color:var(--ink); }
 .classic-bio>.role{grid-column:2;grid-row:1;border-left:3px solid #6880a3;padding:2px 0 3px 15px;margin:2px 0 19px}
 .role-title{display:block;font-family:var(--ui);font-weight:700;font-size:15.5px;line-height:1.4;color:#314f74}
 .role-school{display:block;font-family:var(--ui);font-size:13.5px;line-height:1.45;color:#6c7787;margin-top:4px}
@@ -363,7 +353,6 @@ html[data-theme="dark"] .media-disclosure .photo-stack img{background:#242e39;bo
 <h1>Siyuan Feng<span class="other-name">冯思远 · Eric Feng</span></h1>
 <div class="classic-bio">
 <div class="classic-photo"><img alt="Portrait of Siyuan Feng" class="portrait" fetchpriority="high" height="684" src="profile.jpg" width="500"/>
-<a class="portrait-email" href="mailto:eric_feng2006@outlook.com">eric_feng2006<wbr>@outlook.com</a>
 <a class="portrait-linkedin" href="https://www.linkedin.com/in/siyuan-feng-aa290044a/" target="_blank" rel="me noopener noreferrer" aria-label="Siyuan Feng on LinkedIn (opens in a new tab)" title="LinkedIn">
   <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
     <circle cx="3" cy="3" r="2.7"/>
